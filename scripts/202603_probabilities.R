@@ -53,7 +53,7 @@ plot_data |>
   labs(
     title = "How likely is 'likely'?",
     subtitle = "We all mean something different.",
-    caption = "The words sound precise. The numbers say otherwise. Data viz by Myo\nSource: Kucharski AJ (2026) CAPphrase, doi: 10.5281/zenodo.18750055",
+    caption = "'The words sound precise. The numbers say otherwise.' Data viz by Myo\nSource: Kucharski AJ (2026) CAPphrase, doi: 10.5281/zenodo.18750055",
     x = NULL,
     y = NULL,
   ) +
